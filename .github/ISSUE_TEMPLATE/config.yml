@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🌐 访问 EasyGoAIGC 实时优惠看板
+    url: https://easygoaigc.com/deals
+    about: 查看完整可排序的 AI 免费额度、高校认证与分步领取指南
+  - name: 💰 查看全球 AI 订阅价格排行
+    url: https://easygoaigc.com/pricing
+    about: 每日自动同步 ChatGPT、Gemini、Claude、Grok 各区实时人民币价格
+  - name: 🏆 查看大模型性能排行榜
+    url: https://easygoaigc.com/leaderboard
+    about: Arena / Artificial Analysis / LiveBench 2.0 每日自动同步榜单

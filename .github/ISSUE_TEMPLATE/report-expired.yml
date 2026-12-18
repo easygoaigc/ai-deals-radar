@@ -1,0 +1,48 @@
+name: "🚩 反馈优惠活动失效 / 规则变更"
+description: "发现 EasyGoAIGC 某条 AI 优惠已领完、404 或规则有变动？填写后我们会尽快核实处理。"
+title: "[失效反馈] "
+labels: ["expired-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢帮大家避坑！本仓库为 **[EasyGoAIGC (easygoaigc.com)](https://easygoaigc.com/deals)** 公开反馈通道，**无需填写任何个人账号或隐私信息**。
+
+  - type: input
+    id: deal_id
+    attributes:
+      label: 活动名称或 ID（选填）
+      description: 例如 microsoft-azure-for-students 或活动标题
+      placeholder: "请填写活动标题或 ID"
+    validations:
+      required: false
+
+  - type: input
+    id: deal_url
+    attributes:
+      label: EasyGoAIGC 详情页链接（选填）
+      placeholder: "https://easygoaigc.com/deals/..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 遇到的情况
+      options:
+        - 活动已结束 / 官方已下架
+        - 免费额度已领完 / 兑换码失效
+        - 官方链接无法打开（404 / 410）
+        - 门槛或规则发生变化（需更新避坑提醒）
+        - 推荐新的官方免费优惠线索
+    validations:
+      required: true
+
+  - type: textarea
+    id: detail
+    attributes:
+      label: 补充说明
+      description: 可简单描述页面报错提示或最新规则变化
+      placeholder: "例如：刚测试官网显示活动已于昨日截止..."
+    validations:
+      required: true
