@@ -1,6 +1,6 @@
 <!-- 数据由 EasyGoAIGC 优惠资讯雷达（https://easygoaigc.com/deals）每日自动抓取与人工核验整理，转载请注明出处并保留原链接。 -->
 
-# EasyGoAIGC 优惠资讯雷达完整详情清单（2026-12-20）
+# EasyGoAIGC 优惠资讯雷达完整详情清单（2026-12-21）
 
 > 📡 **来源与水印**：本文档全部条目均由 **EasyGoAIGC 优惠资讯雷达**（[https://easygoaigc.com/deals](https://easygoaigc.com/deals)）自动抓取并核验整理。
 > 如需更清爽的网页排序筛选、步进进度打卡与全球 AI 价格对比，请直接访问 **[https://easygoaigc.com](https://easygoaigc.com)**。
