@@ -4,9 +4,9 @@
   "homepage": "https://easygoaigc.com",
   "feedbackRepo": "https://github.com/easygoaigc/ai-deals-radar",
   "watermark": "数据由 EasyGoAIGC 优惠资讯雷达（https://easygoaigc.com/deals）每日自动抓取与人工核验整理，转载请注明出处并保留原链接。",
-  "updatedAt": "2026-12-21T06:20:00.762Z",
-  "syncDate": "2026-12-21",
-  "activeCount": 105,
+  "updatedAt": "2026-12-21T19:34:34.246Z",
+  "syncDate": "2026-12-22",
+  "activeCount": 103,
   "deals": [
     {
       "id": "chatgpt-skydive-preview",
@@ -810,23 +810,6 @@
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/ark-coding-glm54)"
     },
     {
-      "id": "ark-agent-minimax-m4",
-      "toolName": "火山方舟 Agent Plan",
-      "title": "火山方舟 Agent Plan minimax-m4 的 8 折优惠如何生效？",
-      "summary": "个人版指定模型按活动抵扣系数计费，结束日 23:59:59 截止。",
-      "dateLabel": "截止 2026-12-21",
-      "endDate": "2026-12-21",
-      "addedDate": "2026-12-20",
-      "verifiedAt": "2026-12-20",
-      "pitfalls": [
-        "仅影响指定模型用量，不是订阅价格折扣，名称相近的其他版本不一定适用。"
-      ],
-      "guideUrl": "https://easygoaigc.com/deals/ark-agent-minimax-m4",
-      "officialUrl": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/agent-plan-personal-model-discount",
-      "reportExpiredUrl": "https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+%E7%81%AB%E5%B1%B1%E6%96%B9%E8%88%9F+Agent+Plan+minimax-m4+%E7%9A%84+8+%E6%8A%98%E4%BC%98%E6%83%A0%E5%A6%82%E4%BD%95%E7%94%9F%E6%95%88%EF%BC%9F+%28ark-agent-minimax-m4%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60ark-agent-minimax-m4%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fark-agent-minimax-m4%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/ark-agent-minimax-m4)"
-    },
-    {
       "id": "bailian-plan-first",
       "toolName": "阿里云百炼",
       "title": "阿里云百炼 Token Plan 首购多少钱？北京地域个人版优惠",
@@ -1299,23 +1282,6 @@
       "officialUrl": "https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-trae?lang=zh",
       "reportExpiredUrl": "https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E5%9B%BD%E5%86%85%E7%89%88%E9%82%80%E8%AF%B7%E6%96%B0%E7%94%A8%E6%88%B7%E5%8F%8C%E6%96%B9%E5%90%84%E5%BE%97+500+%E7%A7%AF%E5%88%86+%28trae-invite%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-invite%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-invite%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report",
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-invite)"
-    },
-    {
-      "id": "qoder-ultimate",
-      "toolName": "Qoder",
-      "title": "Qoder Ultimate 每日免费额度谁能领？超出后按四折计费",
-      "summary": "个人 Pro、Pro+ 和 Ultra 付费用户享每日免费额度，Lite 不含此额度。活动期间个人用户的计费倍率从 2 倍降至 0.8 倍。",
-      "dateLabel": "截止 2026-12-21",
-      "endDate": "2026-12-21",
-      "addedDate": "2026-12-20",
-      "verifiedAt": "2026-12-20",
-      "pitfalls": [
-        "北京时间 2026-12-21 23:59 截止，每天零点重置不结转，超出后按 0.8 倍抵扣，续订费用不变。"
-      ],
-      "guideUrl": "https://easygoaigc.com/deals/qoder-ultimate",
-      "officialUrl": "https://docs.qoder.com/events/ultimatefreedec",
-      "reportExpiredUrl": "https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+Ultimate+%E6%AF%8F%E6%97%A5%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%E8%B0%81%E8%83%BD%E9%A2%86%EF%BC%9F%E8%B6%85%E5%87%BA%E5%90%8E%E6%8C%89%E5%9B%9B%E6%8A%98%E8%AE%A1%E8%B4%B9+%28qoder-ultimate%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-ultimate%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-ultimate%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-ultimate)"
     },
     {
       "id": "qoder-flova",
