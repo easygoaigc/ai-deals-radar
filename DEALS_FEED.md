@@ -1,6 +1,6 @@
 <!-- 数据由 EasyGoAIGC 优惠资讯雷达（https://easygoaigc.com/deals）每日自动抓取与人工核验整理，转载请注明出处并保留原链接。 -->
 
-# EasyGoAIGC 优惠资讯雷达完整详情清单（2026-12-22）
+# EasyGoAIGC 优惠资讯雷达完整详情清单（2026-12-23）
 
 > 📡 **来源与水印**：本文档全部条目均由 **EasyGoAIGC 优惠资讯雷达**（[https://easygoaigc.com/deals](https://easygoaigc.com/deals)）自动抓取并核验整理。
 > 如需更清爽的网页排序筛选、步进进度打卡与全球 AI 价格对比，请直接访问 **[https://easygoaigc.com](https://easygoaigc.com)**。
@@ -825,29 +825,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+GitHub+Copilot+Pro+%E5%AD%A6%E7%94%9F%E7%89%88%E6%80%8E%E4%B9%88%E5%BC%80%E9%80%9A%EF%BC%9FGitHub+Education+%E8%AE%A4%E8%AF%81%E6%AD%A5%E9%AA%A4+%28github-copilot-student%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60github-copilot-student%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fgithub-copilot-student%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/github-copilot-student)_
 
-## 74. [TRAE] TRAE 国内版邀请新用户双方各得 500 积分
-
-- **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-invite
-- **活动入口**：https://docs.trae.cn/ide_invite-new-users-to-earn-credits-for-trae?lang=zh
-- **有效期**：截止 2026-12-22 · **收录于**：`2026-12-20` · **核验于**：`2026-12-20`
-- **简介**：受邀好友须通过专属入口首次注册并成功登录，积分有效 31 天。 12 月 22 日北京时间 21:00 截止。
-- **详细避坑提醒**：
-  - 北京时间晚九点结束。邀请人累计上限 3500 积分，额外餐券限量。
-- **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E5%9B%BD%E5%86%85%E7%89%88%E9%82%80%E8%AF%B7%E6%96%B0%E7%94%A8%E6%88%B7%E5%8F%8C%E6%96%B9%E5%90%84%E5%BE%97+500+%E7%A7%AF%E5%88%86+%28trae-invite%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-invite%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-invite%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
-- _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-invite)_
-
-## 75. [Qoder] Qoder 联合 Flova 送 200 创作积分
-
-- **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-flova
-- **活动入口**：https://docs.qoder.com/events/flova-video-challenge
-- **有效期**：截止 2026-12-22 · **收录于**：`2026-12-20` · **核验于**：`2026-12-20`
-- **简介**：符合条件的 Flova 账号限领一次，无需投稿。
-- **详细避坑提醒**：
-  - 限量，截止日北京时间 23 时 59 分积分失效，其他付费服务另计。
-- **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E8%81%94%E5%90%88+Flova+%E9%80%81+200+%E5%88%9B%E4%BD%9C%E7%A7%AF%E5%88%86+%28qoder-flova%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-flova%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-flova%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
-- _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-flova)_
-
-## 76. [Qoder] Qoder 国际版 Step 5 六折怎么用？积分倍率降到 0.18 倍
+## 74. [Qoder] Qoder 国际版 Step 5 六折怎么用？积分倍率降到 0.18 倍
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-step5
 - **活动入口**：https://docs.qoder.com/events/step-5-discount
@@ -858,7 +836,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%9B%BD%E9%99%85%E7%89%88+Step+5+%E5%85%AD%E6%8A%98%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F%E7%A7%AF%E5%88%86%E5%80%8D%E7%8E%87%E9%99%8D%E5%88%B0+0.18+%E5%80%8D+%28qoder-step5%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-step5%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-step5%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-step5)_
 
-## 77. [Qoder] Qoder 国际版 Lite 和 Pro 首月优惠怎么参加？
+## 75. [Qoder] Qoder 国际版 Lite 和 Pro 首月优惠怎么参加？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-first-month
 - **活动入口**：https://docs.qoder.com/events/december-first-purchase
@@ -869,7 +847,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%9B%BD%E9%99%85%E7%89%88+Lite+%E5%92%8C+Pro+%E9%A6%96%E6%9C%88%E4%BC%98%E6%83%A0%E6%80%8E%E4%B9%88%E5%8F%82%E5%8A%A0%EF%BC%9F+%28qoder-first-month%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-first-month%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-first-month%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-first-month)_
 
-## 78. [Qoder] Qoder 国际版个人月付续费能多领多少积分？
+## 76. [Qoder] Qoder 国际版个人月付续费能多领多少积分？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-renewal
 - **活动入口**：https://docs.qoder.com/events/december-renewal
@@ -880,7 +858,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%9B%BD%E9%99%85%E7%89%88%E4%B8%AA%E4%BA%BA%E6%9C%88%E4%BB%98%E7%BB%AD%E8%B4%B9%E8%83%BD%E5%A4%9A%E9%A2%86%E5%A4%9A%E5%B0%91%E7%A7%AF%E5%88%86%EF%BC%9F+%28qoder-renewal%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-renewal%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-renewal%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-renewal)_
 
-## 79. [Qoder] Qoder 国际版邀请好友最高得 1150 积分
+## 77. [Qoder] Qoder 国际版邀请好友最高得 1150 积分
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-referral
 - **活动入口**：https://docs.qoder.com/events/invite-friends
@@ -891,7 +869,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%9B%BD%E9%99%85%E7%89%88%E9%82%80%E8%AF%B7%E5%A5%BD%E5%8F%8B%E6%9C%80%E9%AB%98%E5%BE%97+1150+%E7%A7%AF%E5%88%86+%28qoder-referral%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-referral%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-referral%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-referral)_
 
-## 80. [Qoder] Qoder 国际版每日 100 积分怎么领？
+## 78. [Qoder] Qoder 国际版每日 100 积分怎么领？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-daily-credits
 - **活动入口**：https://docs.qoder.com/events/100credits
@@ -902,7 +880,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%9B%BD%E9%99%85%E7%89%88%E6%AF%8F%E6%97%A5+100+%E7%A7%AF%E5%88%86%E6%80%8E%E4%B9%88%E9%A2%86%EF%BC%9F+%28qoder-daily-credits%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-daily-credits%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-daily-credits%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-daily-credits)_
 
-## 81. [Qoder] Qoder 哪些付费用户可以免积分使用 Efficient？
+## 79. [Qoder] Qoder 哪些付费用户可以免积分使用 Efficient？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-efficient
 - **活动入口**：https://docs.qoder.com/events/efficientunlimited
@@ -913,7 +891,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+%E5%93%AA%E4%BA%9B%E4%BB%98%E8%B4%B9%E7%94%A8%E6%88%B7%E5%8F%AF%E4%BB%A5%E5%85%8D%E7%A7%AF%E5%88%86%E4%BD%BF%E7%94%A8+Efficient%EF%BC%9F+%28qoder-efficient%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-efficient%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-efficient%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-efficient)_
 
-## 82. [Qoder] Qoder Qwen3.8 闲时用量怎么省？
+## 80. [Qoder] Qoder Qwen3.8 闲时用量怎么省？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-qwen-offpeak
 - **活动入口**：https://docs.qoder.com/events/offpeakrate
@@ -924,7 +902,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+Qwen3.8+%E9%97%B2%E6%97%B6%E7%94%A8%E9%87%8F%E6%80%8E%E4%B9%88%E7%9C%81%EF%BC%9F+%28qoder-qwen-offpeak%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-qwen-offpeak%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-qwen-offpeak%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-qwen-offpeak)_
 
-## 83. [硅基流动] 硅基流动免费档有哪些模型？翻译和 OCR 接口怎么选？
+## 81. [硅基流动] 硅基流动免费档有哪些模型？翻译和 OCR 接口怎么选？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/siliconflow-free-models
 - **活动入口**：https://www.siliconflow.cn/pricing
@@ -935,7 +913,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+%E7%A1%85%E5%9F%BA%E6%B5%81%E5%8A%A8%E5%85%8D%E8%B4%B9%E6%A1%A3%E6%9C%89%E5%93%AA%E4%BA%9B%E6%A8%A1%E5%9E%8B%EF%BC%9F%E7%BF%BB%E8%AF%91%E5%92%8C+OCR+%E6%8E%A5%E5%8F%A3%E6%80%8E%E4%B9%88%E9%80%89%EF%BC%9F+%28siliconflow-free-models%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60siliconflow-free-models%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fsiliconflow-free-models%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/siliconflow-free-models)_
 
-## 84. [TRAE] TRAE 国内版连续包月首月多少钱？
+## 82. [TRAE] TRAE 国内版连续包月首月多少钱？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-first-month
 - **活动入口**：https://docs.trae.cn/ide_plans-and-billing
@@ -946,7 +924,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E5%9B%BD%E5%86%85%E7%89%88%E8%BF%9E%E7%BB%AD%E5%8C%85%E6%9C%88%E9%A6%96%E6%9C%88%E5%A4%9A%E5%B0%91%E9%92%B1%EF%BC%9F+%28trae-first-month%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-first-month%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-first-month%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-first-month)_
 
-## 85. [TRAE] TRAE 国内免费版注册和登录送多少积分？
+## 83. [TRAE] TRAE 国内免费版注册和登录送多少积分？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-login-credits
 - **活动入口**：https://docs.trae.cn/ide_plans-and-billing
@@ -957,7 +935,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E5%9B%BD%E5%86%85%E5%85%8D%E8%B4%B9%E7%89%88%E6%B3%A8%E5%86%8C%E5%92%8C%E7%99%BB%E5%BD%95%E9%80%81%E5%A4%9A%E5%B0%91%E7%A7%AF%E5%88%86%EF%BC%9F+%28trae-login-credits%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-login-credits%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-login-credits%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-login-credits)_
 
-## 86. [Qoder] Qoder Pro 新用户试用含 300 积分
+## 84. [Qoder] Qoder Pro 新用户试用含 300 积分
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-pro-trial
 - **活动入口**：https://docs.qoder.com/account/pricing
@@ -968,7 +946,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+Pro+%E6%96%B0%E7%94%A8%E6%88%B7%E8%AF%95%E7%94%A8%E5%90%AB+300+%E7%A7%AF%E5%88%86+%28qoder-pro-trial%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-pro-trial%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-pro-trial%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-pro-trial)_
 
-## 87. [Qoder] Qoder Developer Pass 开源贡献者如何申请 Ultra 权益？
+## 85. [Qoder] Qoder Developer Pass 开源贡献者如何申请 Ultra 权益？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/qoder-developer-pass
 - **活动入口**：https://docs.qoder.com/events/opensource
@@ -979,7 +957,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Qoder+Developer+Pass+%E5%BC%80%E6%BA%90%E8%B4%A1%E7%8C%AE%E8%80%85%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7+Ultra+%E6%9D%83%E7%9B%8A%EF%BC%9F+%28qoder-developer-pass%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60qoder-developer-pass%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fqoder-developer-pass%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-developer-pass)_
 
-## 88. [Lovable] Lovable 学生如何申请 Pro 五折？
+## 86. [Lovable] Lovable 学生如何申请 Pro 五折？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/lovable-student
 - **活动入口**：https://lovable.dev/students
@@ -990,7 +968,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Lovable+%E5%AD%A6%E7%94%9F%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7+Pro+%E4%BA%94%E6%8A%98%EF%BC%9F+%28lovable-student%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60lovable-student%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Flovable-student%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/lovable-student)_
 
-## 89. [Bolt] Bolt 免费档每月能用多少 Token？每日上限是多少？
+## 87. [Bolt] Bolt 免费档每月能用多少 Token？每日上限是多少？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/bolt-free
 - **活动入口**：https://bolt.new/pricing
@@ -1001,7 +979,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Bolt+%E5%85%8D%E8%B4%B9%E6%A1%A3%E6%AF%8F%E6%9C%88%E8%83%BD%E7%94%A8%E5%A4%9A%E5%B0%91+Token%EF%BC%9F%E6%AF%8F%E6%97%A5%E4%B8%8A%E9%99%90%E6%98%AF%E5%A4%9A%E5%B0%91%EF%BC%9F+%28bolt-free%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60bolt-free%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fbolt-free%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/bolt-free)_
 
-## 90. [Dify] Dify Sandbox 免费档每月能运行多少次应用？
+## 88. [Dify] Dify Sandbox 免费档每月能运行多少次应用？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/dify-sandbox
 - **活动入口**：https://dify.ai/pricing
@@ -1012,7 +990,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Dify+Sandbox+%E5%85%8D%E8%B4%B9%E6%A1%A3%E6%AF%8F%E6%9C%88%E8%83%BD%E8%BF%90%E8%A1%8C%E5%A4%9A%E5%B0%91%E6%AC%A1%E5%BA%94%E7%94%A8%EF%BC%9F+%28dify-sandbox%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60dify-sandbox%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fdify-sandbox%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/dify-sandbox)_
 
-## 91. [Linear] Linear 初创团队如何申请 Business 免费使用权
+## 89. [Linear] Linear 初创团队如何申请 Business 免费使用权
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/linear-startup
 - **活动入口**：https://linear.app/startups
@@ -1023,7 +1001,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Linear+%E5%88%9D%E5%88%9B%E5%9B%A2%E9%98%9F%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7+Business+%E5%85%8D%E8%B4%B9%E4%BD%BF%E7%94%A8%E6%9D%83+%28linear-startup%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60linear-startup%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Flinear-startup%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/linear-startup)_
 
-## 92. [Zapier] Zapier 非营利组织如何申请 15% 折扣？
+## 90. [Zapier] Zapier 非营利组织如何申请 15% 折扣？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/zapier-nonprofit
 - **活动入口**：https://zapier.com/non-profits
@@ -1034,7 +1012,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Zapier+%E9%9D%9E%E8%90%A5%E5%88%A9%E7%BB%84%E7%BB%87%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7+15%25+%E6%8A%98%E6%89%A3%EF%BC%9F+%28zapier-nonprofit%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60zapier-nonprofit%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fzapier-nonprofit%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/zapier-nonprofit)_
 
-## 93. [WorkBuddy] WorkBuddy 免费档每月 500 积分，能和 WorkBuddy Code 叠加吗？
+## 91. [WorkBuddy] WorkBuddy 免费档每月 500 积分，能和 WorkBuddy Code 叠加吗？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/workbuddy-starter
 - **活动入口**：https://www.codebuddy.cn/docs/ide/Account/pricing
@@ -1045,7 +1023,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+WorkBuddy+%E5%85%8D%E8%B4%B9%E6%A1%A3%E6%AF%8F%E6%9C%88+500+%E7%A7%AF%E5%88%86%EF%BC%8C%E8%83%BD%E5%92%8C+WorkBuddy+Code+%E5%8F%A0%E5%8A%A0%E5%90%97%EF%BC%9F+%28workbuddy-starter%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60workbuddy-starter%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fworkbuddy-starter%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/workbuddy-starter)_
 
-## 94. [TRAE 轻量版] TRAE 轻量版新用户注册有什么积分？
+## 92. [TRAE 轻量版] TRAE 轻量版新用户注册有什么积分？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-lite-new
 - **活动入口**：https://docs-lite.trae.cn/coze_pro_credits
@@ -1056,7 +1034,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E8%BD%BB%E9%87%8F%E7%89%88%E6%96%B0%E7%94%A8%E6%88%B7%E6%B3%A8%E5%86%8C%E6%9C%89%E4%BB%80%E4%B9%88%E7%A7%AF%E5%88%86%EF%BC%9F+%28trae-lite-new%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-lite-new%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-lite-new%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-lite-new)_
 
-## 95. [TRAE 轻量版] TRAE 轻量版个人用户每天登录能领多少积分？
+## 93. [TRAE 轻量版] TRAE 轻量版个人用户每天登录能领多少积分？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-lite-login
 - **活动入口**：https://docs-lite.trae.cn/coze_pro_premium_package_faq
@@ -1067,7 +1045,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E8%BD%BB%E9%87%8F%E7%89%88%E4%B8%AA%E4%BA%BA%E7%94%A8%E6%88%B7%E6%AF%8F%E5%A4%A9%E7%99%BB%E5%BD%95%E8%83%BD%E9%A2%86%E5%A4%9A%E5%B0%91%E7%A7%AF%E5%88%86%EF%BC%9F+%28trae-lite-login%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-lite-login%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-lite-login%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-lite-login)_
 
-## 96. [Devin] Devin Bots 免费档能用哪些功能？
+## 94. [Devin] Devin Bots 免费档能用哪些功能？
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/devin-bots-free
 - **活动入口**：https://devin.ai/pricing
@@ -1078,7 +1056,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Devin+Bots+%E5%85%8D%E8%B4%B9%E6%A1%A3%E8%83%BD%E7%94%A8%E5%93%AA%E4%BA%9B%E5%8A%9F%E8%83%BD%EF%BC%9F+%28devin-bots-free%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60devin-bots-free%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fdevin-bots-free%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/devin-bots-free)_
 
-## 97. [TRAE] TRAE 国际版免费档有哪些限制
+## 95. [TRAE] TRAE 国际版免费档有哪些限制
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-global-free
 - **活动入口**：https://www.trae.ai/pricing
@@ -1089,7 +1067,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E5%9B%BD%E9%99%85%E7%89%88%E5%85%8D%E8%B4%B9%E6%A1%A3%E6%9C%89%E5%93%AA%E4%BA%9B%E9%99%90%E5%88%B6+%28trae-global-free%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-global-free%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-global-free%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-global-free)_
 
-## 98. [TRAE 轻量版] TRAE 轻量版受邀用户每日登录领 60 积分
+## 96. [TRAE 轻量版] TRAE 轻量版受邀用户每日登录领 60 积分
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/trae-lite-invited
 - **活动入口**：https://docs-lite.trae.cn/guides_coze_points_activity_rules
@@ -1100,7 +1078,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+TRAE+%E8%BD%BB%E9%87%8F%E7%89%88%E5%8F%97%E9%82%80%E7%94%A8%E6%88%B7%E6%AF%8F%E6%97%A5%E7%99%BB%E5%BD%95%E9%A2%86+60+%E7%A7%AF%E5%88%86+%28trae-lite-invited%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60trae-lite-invited%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Ftrae-lite-invited%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-lite-invited)_
 
-## 99. [Cerebras Inference] Cerebras Inference 免费 API 怎么用？注册与推理额度查询
+## 97. [Cerebras Inference] Cerebras Inference 免费 API 怎么用？注册与推理额度查询
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/cerebras-inference-free-developer-api
 - **活动入口**：https://inference-docs.cerebras.ai/support/rate-limits
@@ -1112,7 +1090,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Cerebras+Inference+%E5%85%8D%E8%B4%B9+API+%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F%E6%B3%A8%E5%86%8C%E4%B8%8E%E6%8E%A8%E7%90%86%E9%A2%9D%E5%BA%A6%E6%9F%A5%E8%AF%A2+%28cerebras-inference-free-developer-api%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60cerebras-inference-free-developer-api%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fcerebras-inference-free-developer-api%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/cerebras-inference-free-developer-api)_
 
-## 100. [SambaNova Cloud] SambaNova Cloud 免费 API 怎么用？开发者注册与配额
+## 98. [SambaNova Cloud] SambaNova Cloud 免费 API 怎么用？开发者注册与配额
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/sambanova-cloud-free-api
 - **活动入口**：https://cloud.sambanova.ai/
@@ -1124,7 +1102,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+SambaNova+Cloud+%E5%85%8D%E8%B4%B9+API+%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F%E5%BC%80%E5%8F%91%E8%80%85%E6%B3%A8%E5%86%8C%E4%B8%8E%E9%85%8D%E9%A2%9D+%28sambanova-cloud-free-api%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60sambanova-cloud-free-api%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fsambanova-cloud-free-api%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/sambanova-cloud-free-api)_
 
-## 101. [OpenRouter] OpenRouter 免费模型怎么用？API 密钥申请与每日调用限制
+## 99. [OpenRouter] OpenRouter 免费模型怎么用？API 密钥申请与每日调用限制
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/openrouter-free-models-router
 - **活动入口**：https://openrouter.ai/models?max_price=0
@@ -1136,7 +1114,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+OpenRouter+%E5%85%8D%E8%B4%B9%E6%A8%A1%E5%9E%8B%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9FAPI+%E5%AF%86%E9%92%A5%E7%94%B3%E8%AF%B7%E4%B8%8E%E6%AF%8F%E6%97%A5%E8%B0%83%E7%94%A8%E9%99%90%E5%88%B6+%28openrouter-free-models-router%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60openrouter-free-models-router%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fopenrouter-free-models-router%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/openrouter-free-models-router)_
 
-## 102. [Groq] Groq Cloud 免费 API 怎么申请？推理配额与限流说明
+## 100. [Groq] Groq Cloud 免费 API 怎么申请？推理配额与限流说明
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/groq-cloud-free-fast-api
 - **活动入口**：https://console.groq.com/keys
@@ -1148,7 +1126,7 @@
 - **反馈失效**：[提交该条活动失效反馈](https://github.com/easygoaigc/ai-deals-radar/issues/new?title=%5B%E5%A4%B1%E6%95%88%E5%8F%8D%E9%A6%88%5D+Groq+Cloud+%E5%85%8D%E8%B4%B9+API+%E6%80%8E%E4%B9%88%E7%94%B3%E8%AF%B7%EF%BC%9F%E6%8E%A8%E7%90%86%E9%85%8D%E9%A2%9D%E4%B8%8E%E9%99%90%E6%B5%81%E8%AF%B4%E6%98%8E+%28groq-cloud-free-fast-api%29&body=%23%23%23+%E6%B4%BB%E5%8A%A8%E5%A4%B1%E6%95%88+%2F+%E8%A7%84%E5%88%99%E5%8F%98%E6%9B%B4%E5%8F%8D%E9%A6%88%0A-+**%E6%B4%BB%E5%8A%A8+ID**%EF%BC%9A%60groq-cloud-free-fast-api%60%0A-+**EasyGoAIGC+%E8%AF%A6%E6%83%85%E9%A1%B5**%EF%BC%9Ahttps%3A%2F%2Feasygoaigc.com%2Fdeals%2Fgroq-cloud-free-fast-api%0A-+**%E9%81%87%E5%88%B0%E7%9A%84%E6%83%85%E5%86%B5**%EF%BC%9A%EF%BC%88%E5%A6%82%EF%BC%9A%E6%B4%BB%E5%8A%A8%E9%A1%B5+404+%2F+%E4%BC%98%E6%83%A0%E5%B7%B2%E4%B8%8B%E7%BA%BF+%2F+%E5%90%8D%E9%A2%9D%E9%A2%86%E5%AE%8C+%2F+%E4%BB%85%E9%99%90%E9%83%A8%E5%88%86%E5%9C%B0%E5%8C%BA%EF%BC%89%0A%0A%3E+%E6%8F%90%E7%A4%BA%EF%BC%9A%E6%97%A0%E9%9C%80%E5%A1%AB%E5%86%99%E4%BB%BB%E4%BD%95%E4%B8%AA%E4%BA%BA%E9%9A%90%E7%A7%81%E6%88%96%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF%E3%80%82&labels=expired-report)
 - _来源水印：整理自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/groq-cloud-free-fast-api)_
 
-## 103. [SiliconFlow] 硅基流动新用户免费 Token 怎么领？注册与余额查询
+## 101. [SiliconFlow] 硅基流动新用户免费 Token 怎么领？注册与余额查询
 
 - **完整图文领取指南（EasyGoAIGC）**：https://easygoaigc.com/deals/siliconflow-free-tokens
 - **活动入口**：https://cloud.siliconflow.cn/

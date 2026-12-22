@@ -4,9 +4,9 @@
   "homepage": "https://easygoaigc.com",
   "feedbackRepo": "https://github.com/easygoaigc/ai-deals-radar",
   "watermark": "数据由 EasyGoAIGC 优惠资讯雷达（https://easygoaigc.com/deals）每日自动抓取与人工核验整理，转载请注明出处并保留原链接。",
-  "updatedAt": "2026-12-22T09:34:53.717Z",
-  "syncDate": "2026-12-22",
-  "activeCount": 103,
+  "updatedAt": "2026-12-22T19:30:57.857Z",
+  "syncDate": "2026-12-23",
+  "activeCount": 101,
   "deals": [
     {
       "id": "chatgpt-skydive-preview",
@@ -737,26 +737,6 @@
       "verifiedAt": "2026-12-16",
       "guideUrl": "https://easygoaigc.com/deals/github-copilot-student",
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/github-copilot-student)"
-    },
-    {
-      "id": "trae-invite",
-      "toolName": "TRAE",
-      "title": "TRAE 国内版邀请新用户双方各得 500 积分",
-      "dateLabel": "截止 2026-12-22",
-      "endDate": "2026-12-22",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/trae-invite",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/trae-invite)"
-    },
-    {
-      "id": "qoder-flova",
-      "toolName": "Qoder",
-      "title": "Qoder 联合 Flova 送 200 创作积分",
-      "dateLabel": "截止 2026-12-22",
-      "endDate": "2026-12-22",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/qoder-flova",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/qoder-flova)"
     },
     {
       "id": "qoder-step5",
