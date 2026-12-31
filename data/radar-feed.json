@@ -4,9 +4,9 @@
   "homepage": "https://easygoaigc.com",
   "feedbackRepo": "https://github.com/easygoaigc/ai-deals-radar",
   "watermark": "数据由 EasyGoAIGC 优惠资讯雷达（https://easygoaigc.com/deals）每日自动抓取与人工核验整理，转载请注明出处并保留原链接。",
-  "updatedAt": "2026-12-31T06:13:04.799Z",
-  "syncDate": "2026-12-31",
-  "activeCount": 101,
+  "updatedAt": "2026-12-31T19:20:12.883Z",
+  "syncDate": "2027-01-01",
+  "activeCount": 93,
   "deals": [
     {
       "id": "chatgpt-skydive-preview",
@@ -37,16 +37,6 @@
       "verifiedAt": "2026-12-20",
       "guideUrl": "https://easygoaigc.com/deals/lenovo-chatgpt-business",
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/lenovo-chatgpt-business)"
-    },
-    {
-      "id": "chatgpt-business-return",
-      "toolName": "ChatGPT",
-      "title": "ChatGPT Business 回流用户怎么核对每席赠金？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/chatgpt-business-return",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/chatgpt-business-return)"
     },
     {
       "id": "chatgpt-go-india-renewal",
@@ -359,16 +349,6 @@
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/ark-coding-flash-1214)"
     },
     {
-      "id": "tencent-plan-flash-1214",
-      "toolName": "腾讯云 Token Plan",
-      "title": "腾讯云 Token Plan deepseek-v4.1-flash-1214 的 3 折优惠如何生效？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/tencent-plan-flash-1214",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/tencent-plan-flash-1214)"
-    },
-    {
       "id": "zhipu-developer-level",
       "toolName": "智谱",
       "title": "智谱开发者如何查询等级折扣和并发权益",
@@ -479,26 +459,6 @@
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/ark-coding-glm54)"
     },
     {
-      "id": "bailian-plan-first",
-      "toolName": "阿里云百炼",
-      "title": "阿里云百炼 Token Plan 首购多少钱？北京地域个人版优惠",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/bailian-plan-first",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/bailian-plan-first)"
-    },
-    {
-      "id": "ark-agent-invite",
-      "toolName": "火山方舟 Agent Plan",
-      "title": "火山方舟 Agent Plan 新用户如何叠加 Small 或 Medium 首单折扣？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/ark-agent-invite",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/ark-agent-invite)"
-    },
-    {
       "id": "aliyun-bailian-new-user-free-quota",
       "toolName": "阿里云百炼",
       "title": "阿里云百炼新用户免费 Token 怎么领？模型额度与有效期查询",
@@ -549,26 +509,6 @@
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/zhipu-glm-flash-api)"
     },
     {
-      "id": "copilot-adaptive-review",
-      "toolName": "GitHub Copilot",
-      "title": "GitHub Copilot 自动代码审查如何享受 30% 折扣？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/copilot-adaptive-review",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/copilot-adaptive-review)"
-    },
-    {
-      "id": "copilot-fusion",
-      "toolName": "GitHub Copilot",
-      "title": "GitHub Copilot Fusion 的 30% 模型费折扣如何使用？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/copilot-fusion",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/copilot-fusion)"
-    },
-    {
       "id": "copilot-auto",
       "toolName": "GitHub Copilot",
       "title": "GitHub Copilot Auto 如何节省模型费用？",
@@ -577,16 +517,6 @@
       "verifiedAt": "2026-12-20",
       "guideUrl": "https://easygoaigc.com/deals/copilot-auto",
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/copilot-auto)"
-    },
-    {
-      "id": "tokenhub-starter",
-      "toolName": "腾讯云 TokenHub",
-      "title": "腾讯云 TokenHub 新用户如何领取模型免费体验包？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/tokenhub-starter",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/tokenhub-starter)"
     },
     {
       "id": "v0-free",
@@ -617,16 +547,6 @@
       "verifiedAt": "2026-12-20",
       "guideUrl": "https://easygoaigc.com/deals/canva-education",
       "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/canva-education)"
-    },
-    {
-      "id": "tencent-plan-kimi-k28",
-      "toolName": "腾讯云 Token Plan",
-      "title": "腾讯云 Token Plan kimi-k2.8-preview 的 8 折优惠如何生效？",
-      "dateLabel": "截止 2026-12-31",
-      "endDate": "2026-12-31",
-      "verifiedAt": "2026-12-20",
-      "guideUrl": "https://easygoaigc.com/deals/tencent-plan-kimi-k28",
-      "attribution": "数据来自 EasyGoAIGC 优惠资讯雷达 (https://easygoaigc.com/deals/tencent-plan-kimi-k28)"
     },
     {
       "id": "wechat-miniapp-ai",
